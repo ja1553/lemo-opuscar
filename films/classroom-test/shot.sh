@@ -1,0 +1,3 @@
+#!/bin/sh
+# review stills: sh shot.sh 1.5 3.2 …
+cd "${LIB:-/home/user/lemo-opuscar}" && LEMO_ANGLE=swiftshader node core/render/still.mjs films/classroom-test "$@" --out "${OUT:-films/classroom-test/stills}"
