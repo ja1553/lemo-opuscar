@@ -6,5 +6,5 @@ export LEMO_ANGLE=${LEMO_ANGLE:-swiftshader}   # software WebGL; on a machine wi
 cd "$LIB"
 node core/render/events.mjs "$HERE"
 "$LIB/.venv/bin/python" "$HERE/mix.py"
-node core/render/video.mjs "$HERE" --fps 24 --workers 4 --out "$HERE/out/video.mp4"
-sh core/render/mux.sh "$HERE/out/video.mp4" "$HERE/out/mix.wav" "$HERE/classroom-test.mp4" 24 1
+node core/render/video.mjs "$HERE" --fps 60 --workers 4 --out "$HERE/out/video.mp4"
+sh core/render/mux.sh "$HERE/out/video.mp4" "$HERE/out/mix.wav" "$HERE/classroom-test.mp4" 60 1
