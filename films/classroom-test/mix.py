@@ -17,7 +17,7 @@ def brush(d=.09): t = S.t_(d); return S.norm(S.bp(S.noise(d), 2500, 9000) * np.s
 for b, m in [(0, 45), (1, 48), (2, 50), (3, 51), (4, 52), (5, 48), (6, 45), (7, 43)]: add(mus, pizz(m), b * B, .5)
 for b, m in [(.67, 69), (1.67, 72), (2, 75), (2.67, 74), (4.67, 69), (5.67, 76), (6, 75), (7, 72)]: add(mus, mar(m), b * B, .2, .3)
 for k in range(16): add(mus, brush(), (k // 2 + (.67 if k % 2 else 0)) * B, .1 if k % 2 else .06, -.35)
-add(mus, pizz(45, .9), 10.05, .5); add(mus, mar(69, .8), 10.05, .16, .3); add(mus, pizz(40, .8), 9.83, .3)
+add(mus, pizz(45, .9), 10.5, .5); add(mus, mar(69, .8), 10.5, .16, .3); add(mus, pizz(40, .8), 10.28, .3)
 # room tone, lower after the plop
 t = np.arange(N) / SR; tone = S.lp(S.brown(DUR), 500)[:N]; tone = np.pad(tone, (0, N - len(tone))); g = .035 * np.where(t < 6.575, 1, .45); fx += (tone * np.convolve(g, np.ones(2400) / 2400, 'same'))[:, None]
 r = np.random.default_rng(4)
@@ -39,8 +39,8 @@ from scipy.signal import fftconvolve
 for e in ev:
     if e['type'] == 'voice':
         v, _ = sf.read(f"{HERE}/voices/{e['id']}.wav"); v = v * .13 / np.sqrt((v[np.abs(v) > .02] ** 2).mean()); wide = e['id'] == 'quiz'
-        add(vo, v, e['t'], 1, .22 if wide else 0); w = fftconvolve(np.stack([v, v], 1), ir, axes=0); [vo[:, c].__iadd__(np.pad(w[:, c], (int(e['t'] * SR), N))[:N] * (.2 if wide else .1)) for c in (0, 1)]
+        add(vo, v, e['t'], 1, .22 if wide else 0); w = fftconvolve(np.stack([v, v], 1), ir, axes=0); [vo[:, c].__iadd__(np.pad(w[:, c], (int(e['t'] * SR), N))[:N] * (.09 if wide else .04)) for c in (0, 1)]
         duck[int((e['t'] - .05) * SR):int((e['t'] + e['dur'] + .05) * SR)] = .45
 duck = np.convolve(np.pad(duck, 2400, mode='edge'), np.ones(4801) / 4801, 'valid')[:, None]
-rms = lambda q: 20 * np.log10(np.sqrt((q[int(1.0 * SR):int(1.9 * SR)] ** 2).mean()) + 1e-9); print('voice over music, dB:', round(rms(vo) - rms(mus * .45 * duck), 1))
+rms = lambda q: 20 * np.log10(np.sqrt((q[int(.6 * SR):int(1.5 * SR)] ** 2).mean()) + 1e-9); print('voice over music, dB:', round(rms(vo) - rms(mus * .45 * duck), 1))
 x = mus * .45 * duck + fx * .5 + vo; x *= .8 / np.abs(x).max(); x[-1200:] *= np.linspace(1, 0, 1200)[:, None]; os.makedirs(HERE + '/out', exist_ok=True); sf.write(HERE + '/out/mix.wav', x, SR)

@@ -1,4 +1,4 @@
 Fonts (SIL OFL 1.1, Google Fonts): Kanit Black Italic (Cadson Demak), Londrina Solid (Marcelo Magalhaes), Patrick Hand (Patrick Wagesreiter)
 three.js r170 (MIT). Rendering, muxing and sound helpers from the library's core/ (MIT, see LICENSE in the library root).
 Characters, set, textures, music and sound effects: made in code for this clip. No samples, no generated images.
-Voices: computer-generated. Chatterbox Turbo by Resemble AI (MIT; its audio carries an inaudible Perth watermark), with timbre references read by Kokoro-82M (Apache-2.0; af_kore, af_sky).
+Voices: computer-generated, designed from written descriptions with Qwen3-TTS 1.7B VoiceDesign (Alibaba Qwen team, Apache-2.0). No real person's voice was cloned.
