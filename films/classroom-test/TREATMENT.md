@@ -16,5 +16,5 @@ Logline: a teacher announces a pop quiz; a student has "already done" and sends 
 | 3 | 5.0-6.9 | insert, desk and mug | pull with settle | the painted props; the turn | air, music out, plop |
 | 4 | 6.9-10.0 | close, teacher | very slow push | deadpan, bubble | silence, ceramic, blips, bass button |
 
-Tempo 96 bpm. Bubbles type on, one blip per letter. No voice, no subtitles: the bubbles are the dialogue.
+Tempo 96 bpm. Spoken lines (computer voices); bubbles type on with the voice and stand in for subtitles. Mouths follow the voice's loudness and brightness.
 Benchmark: 2D-look 3D series animation. Learn: flat cloth, black faces, warm painted sets, shallow focus. Don't take: characters, set dressing, dialogue.

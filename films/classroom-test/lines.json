@@ -1,0 +1,3 @@
+[{"id":"quiz","text":"Pop quiz.","voice":"af_kore","speed":0.85},
+ {"id":"done","text":"Already done!","voice":"af_sky","speed":0.86},
+ {"id":"credit","text":"Extra credit.","voice":"af_kore","speed":0.78}]

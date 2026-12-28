@@ -17,14 +17,12 @@ def brush(d=.09): t = S.t_(d); return S.norm(S.bp(S.noise(d), 2500, 9000) * np.s
 for b, m in [(0, 45), (1, 48), (2, 50), (3, 51), (4, 52), (5, 48), (6, 45)]: add(mus, pizz(m), b * B, .5)
 for b, m in [(.67, 69), (1.67, 72), (2, 75), (2.67, 74), (4.67, 69), (5.67, 76), (6, 75)]: add(mus, mar(m), b * B, .2, .3)
 for k in range(14): add(mus, brush(), (k // 2 + (.67 if k % 2 else 0)) * B, .1 if k % 2 else .06, -.35)
-add(mus, pizz(45, .9), 9.05, .5); add(mus, mar(69, .8), 9.05, .16, .3); add(mus, pizz(40, .8), 8.74, .32)
+add(mus, pizz(45, .9), 9.3, .5); add(mus, mar(69, .8), 9.3, .16, .3); add(mus, pizz(40, .8), 9.08, .3)
 # room tone, lower after the plop
 t = np.arange(N) / SR; tone = S.lp(S.brown(DUR), 500)[:N]; tone = np.pad(tone, (0, N - len(tone))); g = .035 * np.where(t < 5.95, 1, .45); fx += (tone * np.convolve(g, np.ones(2400) / 2400, 'same'))[:, None]
 r = np.random.default_rng(4)
 for e in ev:
-    if e['type'] == 'bubble': add(fx, S.pop(), e['t'], .22)
-    if e['type'] == 'blip':
-        d = .055; q = S.t_(d); f = {'miss': 300, 'juno': 460}[e['who']] * 2 ** (r.integers(-2, 4) / 12); x = np.sin(2 * np.pi * f * q) + .4 * np.sin(4 * np.pi * f * q) + .18 * np.sin(6 * np.pi * f * q); add(fx, S.norm(x * np.sin(np.pi * q / d) ** .6), e['t'], .16, .15 if e['who'] == 'juno' else -.1)
+    if e['type'] == 'bubble': add(fx, S.pop(), e['t'], .13)
     if e['type'] == 'throw': add(fx, S.bp(S.whoosh(.22), 300, 3000), e['t'] - .42, .16, -.3); add(fx, S.whoosh(.5), e['t'] - .05, .5, -.1)
     if e['type'] == 'plop':
         for k, (f0, a) in enumerate([(260, 1), (420, .45), (610, .3)]):
@@ -34,4 +32,15 @@ for e in ev:
         q = S.t_(.35); add(fx, sum(a * np.sin(2 * np.pi * f * q) * np.exp(-q / u) for f, a, u in [(1870, 1, .09), (4120, .5, .05), (6230, .2, .03)]), e['t'] + .01, .13)
     if e['type'] == 'lift': q = S.t_(.2); add(fx, S.norm(S.bp(S.noise(.14), 700, 4000) * np.sin(np.pi * S.t_(.14) / .14)), e['t'] - .12, .07); add(fx, np.sin(2 * np.pi * 2100 * q) * np.exp(-q / .04), e['t'] - .1, .09)
 d = .5; q = S.t_(d); add(fx, S.norm(S.bp(S.noise(d), 700, 2600) * np.sin(np.pi * q / d) * (.6 + .4 * np.sin(2 * np.pi * 14 * q))), 5.35, .1, .3)   # paper in the air
-x = mus * .75 + fx; x *= .8 / np.abs(x).max(); x[-1200:] *= np.linspace(1, 0, 1200)[:, None]; os.makedirs(HERE + '/out', exist_ok=True); sf.write(HERE + '/out/mix.wav', x, SR)
+# voices: dry centre plus a little classroom, music and room duck under them
+vo = np.zeros((N, 2)); duck = np.ones(N); L = {}
+ir = np.random.default_rng(9).standard_normal((int(.45 * SR), 2)) * np.exp(-np.arange(int(.45 * SR)) / SR / .09)[:, None]; ir[:int(.012 * SR)] = 0; ir = np.stack([S.bp(ir[:, c], 250, 4500) for c in (0, 1)], 1); ir /= np.sqrt((ir ** 2).sum(0))
+from scipy.signal import fftconvolve
+for e in ev:
+    if e['type'] == 'voice':
+        v, _ = sf.read(f"{HERE}/voices/{e['id']}.wav"); v = v * .13 / np.sqrt((v[np.abs(v) > .02] ** 2).mean()); wide = e['id'] == 'quiz'
+        add(vo, v, e['t'], 1, .22 if wide else 0); w = fftconvolve(np.stack([v, v], 1), ir, axes=0); [vo[:, c].__iadd__(np.pad(w[:, c], (int(e['t'] * SR), N))[:N] * (.2 if wide else .1)) for c in (0, 1)]
+        duck[int((e['t'] - .05) * SR):int((e['t'] + e['dur'] + .05) * SR)] = .45
+duck = np.convolve(np.pad(duck, 2400, mode='edge'), np.ones(4801) / 4801, 'valid')[:, None]
+rms = lambda q: 20 * np.log10(np.sqrt((q[int(.5 * SR):int(1.4 * SR)] ** 2).mean()) + 1e-9); print('voice over music, dB:', round(rms(vo) - rms(mus * .45 * duck), 1))
+x = mus * .45 * duck + fx * .5 + vo; x *= .8 / np.abs(x).max(); x[-1200:] *= np.linspace(1, 0, 1200)[:, None]; os.makedirs(HERE + '/out', exist_ok=True); sf.write(HERE + '/out/mix.wav', x, SR)
