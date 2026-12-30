@@ -1,0 +1,117 @@
+# id | gap after (s) | text   ({a=b}: written a, spoken b)
+C0|Chapter|WAKING UP
+o1|.5|You wake up on a training pitch in Spain. There is grass in your mouth.
+o2|.6|Somebody has given you a professional football contract. Somebody has made a terrible mistake.
+o3|.6|You check your phone. It flips open. It's {2008=two thousand and eight}.
+o4|.8|Okay. What are you working with? Pace: fine. Shooting: fine. Left foot: decorative. Courage: ask again later.
+o5|.4|But you do have one advantage. You remember everything. Every match. Every goal. Every haircut.
+o6|.5|So you know exactly what's coming. A small guy from Argentina. And a very, very shiny guy from Portugal.
+o7|.5|For the next ten years, those two win every single {Ballon d'Or=Ballon dor}. The golden ball, for the best player on the planet. All ten of them.
+o8|.6|Your challenge is to steal one. Just one.
+o9|.4|Three rules. Rule one: you have to actually play. No betting. No buying a trophy from the shop.
+o10|.4|Rule two: no hurting anybody. You're not a cartoon villain. You're just a cartoon.
+o11|.7|Rule three: you get older. They, for some reason, do not.
+o12|.6|So here's the score. You: zero. Messi: zero. Ronaldo: zero.
+o13|1.0|Enjoy this. It's the last time you'll ever be level.
+C1|Chapter|2008|THE NEW GUY
+a1|.5|Step one: get a team. Barcelona isn't hiring. And Real Madrid thinks you're there to fix the vending machine.
+a2|.6|So you sign for a small club, with big dreams, and one working shower. {Real Mediocre=Ray-al Mediocre}.
+a3|.8|Your coach is called Paco. Paco has a hat, a whistle, and one tactic. The tactic is: run.
+a4|.5|Year one. Ronaldo has just scored forty-two goals in a season for Manchester United. He wins the golden ball.
+a5|1.0|You scored one goal. It was supposed to be a cross.
+a6|.6|Then, summer {2009=two thousand and nine}. Real Madrid buy Ronaldo for eighty million pounds. A world record. Eighty thousand people come to the stadium. And there isn't even a match. They came to watch him stand there.
+a7|.9|At your presentation, there were eleven people. Four of them were lost.
+a8|.8|So now they're both in Spain. In your league. You have to play each of them twice a year. Every year. That's not a fixture list. That's a medical condition.
+a9|.6|First up: Barcelona. Paco gives you one job. Mark Messi. He says, look at him, he's tiny. How bad can it be?
+a10|.7|So you study him. And the first thing you notice is... he's walking.
+a11|.5|Everyone else is sprinting. And Messi's out for a stroll. He looks like a man trying to remember if he left the oven on.
+a12|.6|This is real, by the way. In one match against Real Madrid, somebody measured it. He walked for eighty-three percent of the game. Barcelona won three nil. And he scored.
+a13|.7|He's not resting. He's thinking. He's looking at everything. Who's tired. Who's out of position. Who's you.
+a14|1.1|And then... he stops walking.
+a15|.4|You go left. He goes left too, but better. You go right. He's already been there. He's left a towel on it.
+a16|.8|Your legs make two separate decisions. And you sit down. In the middle of the pitch. Like a toddler who's had enough of the supermarket.
+a17|.8|The next morning, it's on the front page. Your mum buys nine copies. She's very proud. She hasn't read it.
+a18|.9|The bus home is very quiet. Even the driver is disappointed.
+a19|1.0|Messi wins the {2009=two thousand and nine} golden ball. And in the photo of his best goal, that blur at the bottom? That's you. You frame it.
+C2|Chapter|2010|THE LUNCH
+b1|.5|Fine. Messi is magic. You can't learn magic. But Ronaldo? Ronaldo is work. And you can do work.
+b2|.6|So you decide to copy his routine. Now, there's a true story about this.
+b3|.4|His old teammate, Patrice Evra, once got invited to Ronaldo's house for lunch. And he thought: lovely. A big lunch.
+b4|1.0|It was plain chicken. Some salad. And water. That was the lunch.
+b5|.5|Then Ronaldo got up, and said: let's play some football. Then it was a swim. Then it was the sauna. And Evra's advice to the whole world was: if Cristiano invites you for lunch... just say no.
+b6|1.0|You said yes.
+b7|.6|Six a.m.: sit-ups. Seven a.m.: more sit-ups. Eight a.m.: he tells you that was the warm-up.
+b8|.8|Nine a.m.: ice bath. Your soul leaves your body, looks around, and asks for a towel.
+b9|.5|Here's another true one. Rio Ferdinand once beat him at table tennis. Once. So Ronaldo sent his cousin out to buy a table, practised at home for two weeks, came back, and beat him in front of everybody.
+b10|.9|That's how he feels about ping-pong. And you are trying to take his golden ball.
+b11|.8|After a month of this, you do feel different. You have one visible ab. You name him Kevin.
+b12|.5|So you play Real Madrid. There's a corner. The ball comes in. And you jump with him.
+b13|1.0|You go up. You come down. You check your messages. He's still up there.
+b14|.6|They measured one of those, too. In {2019=twenty nineteen}, he headed in a ball from two metres fifty-six. That is higher than the crossbar. He was thirty-four.
+b15|.9|He lands. He runs to the corner. He spins. And the whole stadium shouts the word. You shout it too. You didn't mean to.
+b16|.6|{2010=Twenty ten} goes to Messi. And don't take it personally. That year, Wesley Sneijder won the league, the cup, the Champions League, and played in the World Cup final. He didn't even make the top three.
+C3|Chapter|2011|THE CRYSTAL BALL
+c1|.5|New strategy. You're going to use the one thing they don't have. The future.
+c2|.5|You know where every goal goes. So before the match, you tell your goalkeeper: minute twelve. Bottom left. Don't ask how I know.
+c3|.8|Minute twelve. He dives, bottom left. It's perfect. It's the best dive of his life.
+c4|1.0|Messi looks at him, lying there. And lifts it over the top.
+c5|.8|And that's the problem with knowing the future. You know what he did last time. He doesn't. He's making it up as he goes.
+c6|.5|And then comes the season that broke the calculators. Ronaldo scores sixty goals. Sixty! In one season! In any other century, he's the king of the world.
+c7|.9|Messi scores seventy-three.
+c8|.8|You score six. It's the best year of your career. Your mum makes a banner.
+c9|.5|And in {2012=twenty twelve}, Messi scores ninety-one goals in one calendar year. The old record was eighty-five, and it had stood for forty years. That's a goal every four days.
+c10|1.0|You don't do anything every four days. You had one plant. His name was Gerard. We miss him.
+c11|.9|Messi: four. Ronaldo: one. You: still zero. The man who works the scoreboard has painted your zero on. It saves him time.
+c12|.9|It's three in the morning. You can't sleep. So you ask your goalkeeper: which one is better? He says Messi. You ask the bus driver. He says Ronaldo. They haven't spoken since.
+c13|1.0|Even your mum has a favourite. It isn't you.
+C4|Chapter|2013|THE GENIUS PLAN
+d1|.6|You're twenty-seven. This is your prime. And you've got a plan so good, Paco takes his hat off.
+d2|.5|If you can't stop them one on one, don't go one on one. Put two men on Messi. He goes between them. Put three on him. You all bump heads.
+d3|.5|So you put four men on Messi. And it works! It actually works! He can't turn! He can't shoot!
+d4|1.0|So he passes. To the guy nobody was marking. Because everybody was, you know... here.
+d5|.6|Same plan for Ronaldo. You don't give him anything. You give him one metre of space. He says thank you, and uses the metre.
+d6|.5|Then there's a free kick. He takes five steps back. Legs apart. Deep breath. Like a cowboy who's about to fight the sun. And you're in the wall.
+d7|.9|The ball doesn't spin. It goes left. It goes right. And then it just... makes a decision.
+d8|.6|But then. Minute eighty-eight. Something happens. You slide in, and you win the ball. Off Cristiano Ronaldo.
+d9|1.0|The whole stadium goes quiet. He looks at you. You look at him. For one whole second, you are a proper footballer.
+d10|1.0|You lose five nil. But nobody can ever take that tackle away from you. Except the referee. It was a foul.
+d11|.6|Ronaldo wins {2013=twenty thirteen}. Ronaldo wins {2014=twenty fourteen}. Messi wins {2015=twenty fifteen}. At this point, they should just print the names on the trophy at the factory.
+C5|Chapter|2016|THE KNEES
+e1|.6|You're thirty now. In the mornings, your knees sound like somebody stepping on crisps.
+e2|.5|But this is what you've been waiting for. They're getting older too. They have to slow down. You did the maths. You made a graph.
+e3|.9|They did not see the graph.
+e4|.7|So you finally do something clever. You stop trying to beat them. And you start trying to understand them.
+e5|.6|When Messi was thirteen, he was tiny. He needed medicine to help him grow, and his family couldn't keep paying for it. Barcelona wanted him so badly that his first agreement was written on a paper napkin.
+e6|.9|That's true. In {2024=twenty twenty-four}, that napkin sold for almost a million dollars. You also have a napkin. It has soup on it.
+e7|.7|Ronaldo grew up on Madeira, a small island in the Atlantic. At twelve, he left his family and moved to Lisbon, alone, to chase this. The other kids laughed at his accent. He cried. And then he went to training.
+e8|.8|So it was never magic against work. The magic guy works. And the work guy is a little bit magic.
+e9|.8|And they each had one thing you never had. They had the other one.
+e10|.6|Nine seasons in Spain together. Messi: four hundred and seventy-two goals. Ronaldo: four hundred and fifty. Every time one of them scored, somewhere, the other one went back outside to practise.
+e11|.8|You were there for a lot of those goals. You had the best seat in football. Four metres away. Facing the wrong way.
+e12|1.0|{2016=Twenty sixteen}, Ronaldo. {2017=Twenty seventeen}, Ronaldo. And the sign finally stops. Five. Five. Zero.
+C6|Chapter|2018|THE OPEN DOOR
+f1|.5|But you remember this year. This is the year the streak ends. Somebody else wins it. The door is finally open!
+f2|.7|You've trained. You've stretched. You ate the chicken. You walk up to the stage...
+f3|1.2|And it's not you.
+f4|.6|It's Luka {Modric=Modrich}. He's thirty-three. He isn't big. He isn't fast. He hardly even scores. He passes.
+f5|.7|When he was a little boy, there was a war. His family lost their home, and they lived in a hotel, as refugees. He learned to play football in the hotel car park.
+f6|.8|They told him he was too small. He kept going. He played for years, right next to Ronaldo, right across from Messi. And he didn't beat them by being them. He beat them by being Luka {Modric=Modrich}.
+f7|1.2|Oh.
+f8|.7|You've spent ten years trying to be a worse Messi. And a much, much worse Ronaldo. Nobody ever tried being you.
+f9|.6|So, your last match. Ronaldo has gone to Italy. It's Barcelona. It's the eighty-ninth minute. And you're marking Messi. Of course you are.
+f10|1.0|He's walking. And this time... you walk too.
+f11|.7|You don't watch the ball. You watch what he's watching. The tired one. The gap. The... oh. It's you. You're the gap.
+f12|.6|He goes. You know what he did last time. You ignore it. And you stick out your weird, decorative left foot.
+f13|2.2|And the ball goes... through his legs.
+f14|1.0|You just nutmegged Lionel Messi. And nobody is ever going to believe you.
+f15|.9|Four seconds later, he takes it back, and scores. Obviously. Six nil.
+f16|.7|But at the whistle, he walks over. He's laughing. And he swaps shirts with you. His smells like history. Yours smells like Paco's van.
+f17|1.4|You hang his shirt on the wall, right next to Gerard. It's the nicest thing you own.
+C7|Chapter|TODAY|THE ANSWER
+g1|.8|So. Could you compete with prime Messi and Ronaldo?
+g2|1.0|No. Absolutely not. Are you insane?
+g3|.6|Ten years. Ten golden balls. Two people. And the rest of us, watching through our fingers.
+g4|.9|But you were on that pitch. You were the blur in the photo. You were the guy in the wall. You were the one who sat down. Somebody had to be there, to make it look that good.
+g5|.6|And years later, a kid walks up to you, and asks the question. Who was better? Messi... or Ronaldo?
+g6|.8|You smile. You were there. You're the only person alive who really knows. The whole park goes quiet. Even the birds want to know.
+g7|1.0|And you say... {Modric=Modrich}.
